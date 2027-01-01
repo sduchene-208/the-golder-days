@@ -1,0 +1,71 @@
+.gallery-intro { --hero-photo-height: clamp(19rem, 33vw, 29rem); }
+.gallery-intro .note { margin-top: .55rem; }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.4rem, 3vw, 2.5rem);
+  padding-top: clamp(1.4rem, 4vw, 3.25rem);
+}
+
+.gallery-card-featured { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+
+.gallery-photo {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--edit-light);
+  background: var(--paper);
+}
+
+.gallery-photo:not(.edit-hero-photo) img { width: 100%; aspect-ratio: 1.8; object-fit: cover; }
+
+.photo-enlarge {
+  position: absolute;
+  right: .7rem;
+  bottom: .7rem;
+  display: grid;
+  place-items: center;
+  width: 2.15rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--edit-forest);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.gallery-photo:hover .photo-enlarge, .gallery-photo:focus-visible .photo-enlarge { background: var(--edit-honey); color: var(--edit-forest); }
+.gallery-card figcaption { padding-block: .65rem .3rem; }
+.gallery-card h2 { font-size: clamp(1.55rem, 2.8vw, 2.3rem); color: var(--edit-forest); }
+.gallery-card figcaption p { margin-top: .35rem; }
+.gallery-card-featured figcaption { padding: .85rem clamp(1rem, 2vw, 1.5rem) 1rem; background: var(--paper); }
+
+.gallery-sample-link {
+  margin-top: clamp(1.6rem, 3vw, 2.6rem);
+  border-top: 1px solid var(--line);
+  padding-block: 1rem clamp(2rem, 4vw, 3.25rem);
+}
+
+.photo-dialog {
+  width: min(52rem, calc(100% - 1.5rem));
+  max-height: calc(100% - 1.5rem);
+  padding: 0;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.photo-dialog::backdrop { background: #243a30eb; }
+.photo-dialog-body { padding: clamp(.75rem, 2vw, 1.2rem); }
+.photo-dialog-heading { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin-bottom: .7rem; }
+.photo-dialog-heading h2 { font-size: clamp(1.35rem, 3vw, 2.15rem); color: var(--edit-forest); }
+.photo-dialog-heading button { padding: .4rem .75rem; background: var(--edit-forest); color: var(--edit-light); border: 1px solid var(--edit-forest); cursor: pointer; }
+.photo-dialog-heading button:hover { background: var(--edit-honey); color: var(--edit-forest); }
+.photo-dialog-image { width: 100%; max-height: 70vh; object-fit: contain; background: var(--paper); }
+.photo-dialog-caption { margin-top: .6rem; }
+
+@media (max-width: 37rem) {
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-photo:not(.edit-hero-photo) img { aspect-ratio: 1.4; }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Phone Preview | The Golder Edit</title>
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    body { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr; justify-items: center; padding: .75rem; }
+    header { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; width: min(100%, 390px); padding-bottom: .55rem; }
+    h1 { font-size: 1.4rem; letter-spacing: -.025em; }
+    nav { display: flex; gap: .85rem; font-size: .85rem; }
+    iframe { display: block; width: min(100%, 390px); height: 100%; border: 1px solid var(--line); background: var(--cream); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Phone preview</h1>
+    <nav aria-label="Preview page">
+      <a class="text-link" href="../index.html" target="phone-site">Homepage</a>
+      <a class="text-link" href="index.html" target="phone-site">Gallery</a>
+      <a class="text-link" href="../sample.html" target="phone-site">Sample plan</a>
+    </nav>
+  </header>
+  <iframe src="../index.html" name="phone-site" title="The Golder Edit at phone width"></iframe>
+</body>
+</html>
